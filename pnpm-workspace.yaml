@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+
+# Keep the reading plugin compatible with stable VitePress 1.x.
+overrides:
+  "@nolebase/ui": 2.18.2

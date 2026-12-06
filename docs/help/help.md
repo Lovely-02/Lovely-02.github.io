@@ -17,7 +17,7 @@
 ## 介绍
 
 - [Yunzai-Bot](https://gitee.com/yoimiya-kokomi/Miao-Yunzai) 是一个功能强大、响应极速的 QQ Bot
-- 用于查询米哈游游戏的多功能机器人
+- 支持米哈游与王者荣耀查询、小游戏、表情制作和群聊娱乐
 
 ## 邀请
 
@@ -27,6 +27,14 @@
 ## 🎮 游戏查询
 
 - [点击跳转](/help/Game/main)
+
+## 🕹️ 小游戏
+
+- [小游戏与玩法规则](/help/MiniGame/main)
+
+## 🎈 娱乐互动
+
+- [表情制作、每日娱乐与漂流瓶](/help/Fun/main)
 
 ## 关于
 
