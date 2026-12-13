@@ -11,6 +11,7 @@ const features = [
 			{ text: '未定事件簿', link: '/help/Game/wd' },
 			{ text: '星布谷地', link: '/help/Game/planet' },
 			{ text: '因缘精灵', link: '/help/Game/hna' },
+			{ text: '鸣潮', link: '/help/Game/ww' },
 			{ text: '王者荣耀', link: '/help/Game/hok' }
 		]
 	},
